@@ -25,3 +25,4 @@ Thumbs.db
 *.wav
 temp/
 live_result.json
+query.txt
